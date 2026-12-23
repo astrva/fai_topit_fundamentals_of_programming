@@ -1,0 +1,2 @@
+student_id,laboratory_id,score,comment,status,submitted_at,review_comment
+s001,lab_01,87.5,Первая попытка,accepted,2026-10-10T12:30:00,
